@@ -1,0 +1,42 @@
+# Flutter build outputs
+build/
+
+# Dart tool files
+.dart_tool/
+.packages
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VS Code
+.vscode/
+
+# iOS
+ios/Pods/
+
+# Android
+android/.gradle/
+android/build/
+
+# Gradle wrapper
+**/gradle-wrapper.jar
+
+# Mac OS
+.DS_Store
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Misc
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Generated plugin registrant
+generated_plugin_registrant.dart

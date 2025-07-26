@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "501641573854",
+    "project_id": "fa-project-ee4a8",
+    "storage_bucket": "fa-project-ee4a8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:501641573854:android:af195abb826a2a9e57194f",
+        "android_client_info": {
+          "package_name": "com.example.u_2fa_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBdVxZk5FhHsbJYFD6z5NL8wWC2yZhHH-g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
