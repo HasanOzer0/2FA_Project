@@ -21,7 +21,7 @@ Kullanıcı giriş yaptıktan sonra karşısına ana ekran gelmektedir. Bu ekran
 - Kodun yanında, eklenen hesabın adı gibi bilgiler görüntülenir.
 - Kodların altında iki buton yer alır:
     - 📋 Kopyalama
-    - 🗑️ Silme
+    - 🗑️ Silmeg 
 - Kodun etrafındaki halka şeklindeki zaman göstergesi, kalan süreye göre renk değiştirir:
     - 0–10 saniye: Mavi
     - 10–20 saniye: Sarı
